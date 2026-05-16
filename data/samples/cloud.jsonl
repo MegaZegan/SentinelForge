@@ -1,0 +1,4 @@
+{"timestamp":"2026-05-16T09:31:00Z","source":"cloud_audit","event_type":"role_assigned","user":"alice","src_ip":"203.0.113.66","target_user":"alice","role":"Global Administrator","status":"success"}
+{"timestamp":"2026-05-16T11:15:00Z","source":"proxy","event_type":"connection","user":"service.backup","src_ip":"10.1.20.5","dst_ip":"203.0.113.200","domain":"dropbox-sync.example","bytes_out":25000000}
+{"timestamp":"2026-05-16T11:20:00Z","source":"proxy","event_type":"connection","user":"service.backup","src_ip":"10.1.20.5","dst_ip":"203.0.113.200","domain":"dropbox-sync.example","bytes_out":30000000}
+{"timestamp":"2026-05-16T11:25:00Z","source":"proxy","event_type":"connection","user":"service.backup","src_ip":"10.1.20.5","dst_ip":"203.0.113.201","domain":"updates.example","bytes_out":1200000}

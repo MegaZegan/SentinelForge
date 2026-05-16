@@ -1,0 +1,10 @@
+[thresholds]
+brute_force_failures = 5
+brute_force_window_minutes = 10
+impossible_travel_minutes = 45
+exfiltration_bytes = 50000000
+
+[iocs]
+ips = ["203.0.113.66", "198.51.100.44"]
+domains = ["command.example", "dropbox-sync.example"]
+user_agents = ["evilbot", "masscan", "sqlmap"]

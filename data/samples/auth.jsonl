@@ -1,0 +1,9 @@
+{"timestamp":"2026-05-16T08:00:00Z","source":"auth","event_type":"login_failed","user":"alice","src_ip":"203.0.113.66","country":"RU","status":"failure"}
+{"timestamp":"2026-05-16T08:01:12Z","source":"auth","event_type":"login_failed","user":"alice","src_ip":"203.0.113.66","country":"RU","status":"failure"}
+{"timestamp":"2026-05-16T08:02:21Z","source":"auth","event_type":"login_failed","user":"alice","src_ip":"203.0.113.66","country":"RU","status":"failure"}
+{"timestamp":"2026-05-16T08:03:33Z","source":"auth","event_type":"login_failed","user":"alice","src_ip":"203.0.113.66","country":"RU","status":"failure"}
+{"timestamp":"2026-05-16T08:04:02Z","source":"auth","event_type":"login_failed","user":"alice","src_ip":"203.0.113.66","country":"RU","status":"failure"}
+{"timestamp":"2026-05-16T08:05:18Z","source":"auth","event_type":"login_success","user":"alice","src_ip":"203.0.113.66","country":"RU","status":"success"}
+{"timestamp":"2026-05-16T09:00:00Z","source":"auth","event_type":"login_success","user":"marta","src_ip":"198.51.100.23","country":"TR","status":"success"}
+{"timestamp":"2026-05-16T09:23:00Z","source":"auth","event_type":"login_success","user":"marta","src_ip":"192.0.2.88","country":"US","status":"success"}
+{"timestamp":"2026-05-16T10:00:00Z","source":"auth","event_type":"login_success","user":"service.backup","src_ip":"10.1.20.5","country":"TR","status":"success"}

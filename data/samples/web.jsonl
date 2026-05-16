@@ -1,0 +1,6 @@
+{"timestamp":"2026-05-16T08:07:00Z","source":"nginx","event_type":"http_request","src_ip":"198.51.100.44","url":"/","status":"200","user_agent":"Mozilla/5.0"}
+{"timestamp":"2026-05-16T08:07:04Z","source":"nginx","event_type":"http_request","src_ip":"198.51.100.44","url":"/wp-admin/setup-config.php","status":"404","user_agent":"masscan"}
+{"timestamp":"2026-05-16T08:07:06Z","source":"nginx","event_type":"http_request","src_ip":"198.51.100.44","url":"/api/search?q=union select password from users","status":"403","user_agent":"sqlmap"}
+{"timestamp":"2026-05-16T08:07:09Z","source":"nginx","event_type":"http_request","src_ip":"198.51.100.44","url":"/download?file=../../../../etc/passwd","status":"403","user_agent":"sqlmap"}
+{"timestamp":"2026-05-16T08:07:11Z","source":"nginx","event_type":"http_request","src_ip":"198.51.100.44","url":"/phpmyadmin/index.php","status":"404","user_agent":"evilbot/1.0"}
+{"timestamp":"2026-05-16T08:07:14Z","source":"nginx","event_type":"http_request","src_ip":"198.51.100.44","url":"/admin?cmd=id","status":"403","user_agent":"evilbot/1.0"}
